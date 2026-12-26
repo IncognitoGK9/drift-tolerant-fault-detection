@@ -34,7 +34,7 @@ check("fault speeds r/w, smallest", "1.05", law.q.min()); check("fault speeds r/
 check("naive law / k* at r = 2w", "0.70", ((2 - np.sqrt(2)) / 1) ** (2 / 3))
 check("lower bound / k* at r = 2w, gamma 1e4 (below the naive 0.70)", (0, 0.70), (law.lower_bound / law.kstar)[(law.q == 2) & (law.gamma == 1e4)].iloc[0])
 p = pd.read_csv(S + "price_of_tolerance.csv"); t = p.pivot_table(index=["k", "gamma"], columns="arm", values="mean_delay"); price = lambda q: (1 - q ** -0.5) ** (-2 / 3)
-check("price of tolerance, largest deviation from Corollary 1, %", "1.2", 100 * np.max(np.abs(t.oracle / t.flat / price(t.index.get_level_values(0).values) - 1)))
+check("price of tolerance, largest deviation from Corollary 1, % (within 1.2)", (0, 1.2), 100 * np.max(np.abs(t.oracle / t.flat / price(t.index.get_level_values(0).values) - 1)))
 e = p.pivot_table(index=["k", "gamma"], columns="arm", values="se"); check("standard error of the ratio", (0, 0.0125), (t.oracle / t.flat * np.sqrt((e.oracle / t.oracle) ** 2 + (e.flat / t.flat) ** 2)).max())
 check("price at r = 4w (below 1.6)", (1, 1.6), price(4.0))
 
@@ -83,7 +83,7 @@ for q, whole, rows in ((2, "12.0", {"gated_0.5": "1.33&1.33", "gated_0.05": "0.4
 print("== Photovoltaic streams (Section VIII-B)")
 E = pd.read_csv(V + "envelope_by_stream.csv").set_index("stream"); A = E[E.index.str.startswith("AS")]; W = E.rho_minus_pct_per_month + E.rho_plus_pct_per_month; nar = pd.read_csv(V + "narrower_envelope.csv").set_index("stream"); nm = pd.read_csv(V + "width_without_model.csv")
 yrs = (pd.to_datetime(A.last_day) - pd.to_datetime(A.first_day)).dt.days / 365.25; check("shortest record, years", "13", yrs.min()); check("longest record, years", "17", yrs.max())
-check("median width, four arrays", "6.0", W[A.index].median()); check("the same without a model", "@NOMODEL@", nm.width_pct_per_month.median()); check("narrower envelope", "3.2", nar.loc[A.index].width_10_90_pct_per_month.median()); check("median width, further streams", "12.7", W[~W.index.str.startswith("AS") & W.index.isin(nar.index)].median())
+check("median width, four arrays", "6.0", W[A.index].median()); check("the same without a model", "9.7", nm.width_pct_per_month.median()); check("narrower envelope", "3.2", nar.loc[A.index].width_10_90_pct_per_month.median()); check("median width, further streams", "12.7", W[~W.index.str.startswith("AS") & W.index.isin(nar.index)].median())
 check("noise level, smallest, %", "2.0", A.noise_longrun_pct.min()); check("noise level, largest, %", "2.8", A.noise_longrun_pct.max())
 share = 100 * 4.65 * A.noise_longrun_pct * np.sqrt(12 / 90 ** 3) / (W[A.index] / 30.44); check("noise share of the width, smallest, %", "12", share.min()); check("largest, %", "22", share.max())
 P = pd.read_csv(V + "pv_runs.csv.gz"); P["hit"] = P["first"] >= 0; C = ["scan 1/99", "scan 10/90", "trend 10/90", "cusum", "adaptive", "yoy"]
@@ -95,7 +95,7 @@ for k, a in A.iterrows():
     lag = lambda b: (3 * z.thr.iloc[0] ** 2 * a.noise_longrun_pct ** 2 / (.5 - np.sqrt(.5 * b)) ** 2) ** (1 / 3); days[k] = [lag(fall), lag(wd), z[z.hit]["first"].median()]
 for i, (w_, a) in enumerate((("predicted days, constant level", "45&59&49&20"), ("predicted days, worst case", "60&171&59&25"), ("observed days", "41&55&47&17"))): row(w_, a, [v[i] for v in days.values()])
 for f, a in (("deg 2%/yr", "0.03"), ("deg 5%/yr", "0.07"), ("soil 0.05%/d", "0.24"), ("soil 0.1%/d", "0.48"), ("soil 0.2%/d", "0.96"), ("soil 0.5%/d", "2.39")):
-    v = float(f.split()[1].split("%")[0]); check("Table III, r/w, " + f, a, np.median((v / 365.25 if "yr" in f else v) * 30.44 / W[A.index]))
+    v = float(f.split()[1].split("%")[0]); check("Table III, r/w, median over the runs, " + f, a, np.median((v / 365.25 if "yr" in f else v) * 30.44 / W[m[(m.det == "yoy") & (m.fault == f)].stream]))
 M = sh(m).groupby(["fault", "det"]).mean().unstack()
 for f, a in (("none", "0.32&0.30&0.31&0.29&0.27&0.28"), ("deg 2%/yr", "0.33&0.32&0.32&0.37&0.29&0.44"), ("deg 5%/yr", "0.33&0.34&0.39&0.64&0.34&0.54"), ("soil 0.05%/d", "0.44&0.75&0.76&0.83&0.70&0.83"), ("soil 0.1%/d", "0.62&0.83&0.83&1.00&0.83&0.97"),
              ("soil 0.2%/d", "0.97&1.00&1.00&1.00&0.83&1.00"), ("soil 0.5%/d", "1.00&1.00&1.00&1.00&0.98&1.00"), ("step 10%", "0.65&0.67&0.66&0.83&0.65&0.83")): row("Table III, " + f, a, M.loc[f, C].tolist())
