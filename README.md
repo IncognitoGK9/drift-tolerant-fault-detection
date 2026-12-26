@@ -64,7 +64,7 @@ Step 3 gives 31 streams: the four arrays and 27 further ones. In three inverters
 
 All random numbers have fixed seeds. On 26 December 2026 everything was repeated from zero with the scripts of this repository:
 
-- **Simulations** (Linux, x86-64, Python 3.13, package versions of `requirements.txt`). The noise runs, detector delays, reference results, law, price and level jumps are identical to the results of the earlier runs. The quadratic programs of Lemma 1 agree to about ten digits.
+- **Simulations** (Linux, x86-64, Python 3.13, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, scikit-learn 1.10.0, cvxpy 1.10.0). The noise runs, detector delays, reference results, law, price and level jumps are identical to the results of the earlier runs. The quadratic programs of Lemma 1 agree to about ten digits.
 - **Solar part** (Linux, 64-bit ARM, Python 3.10, pvlib 0.15.2), from the raw files. All 162,316 runs give the same alarm day and the same threshold as before, and the tables are identical.
 - **Paper.** `check_paper.py` recomputes the reported numbers from the result files, at the precision printed in the paper and its supplement, and all agree.
 
