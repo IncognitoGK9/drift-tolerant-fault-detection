@@ -74,7 +74,7 @@ r = {x: H[np.isclose(H[:, 0], x) & (H[:, 1] == 10)][0] for x in (4.67, 8, 12, 16
 
 print("== Level jumps (supplement, Section S1)")
 b = pd.read_csv(S + "level_jumps.csv").pivot(index="gamma", columns="Lambda", values="mean_delay"); row("extra delay (theory 30)", "30.0&30.1&30.0", (b[1.8] - b[0]).tolist())
-print("== Adaptive references (supplement, Section S2, Table S1)")
+print("== Protecting an adaptive reference (supplement, Section S3, Table S1)")
 for q, whole, rows in ((2, "12.0", {"gated_0.5": "1.33&1.33", "gated_0.05": "0.41&0.41", "frozen_0.5": "1.99&1.99", "frozen_0.05": "0.75&0.75", "capped_0.5": "1.99&8.02", "capped_0.05": "0.75&4.64"}),
                        (4, "6.9", {"gated_0.5": "0.95&0.95", "gated_0.05": "0.45&0.45", "frozen_0.5": "1.46&1.46", "frozen_0.05": "0.76&0.76", "capped_0.5": "1.46&5.43", "capped_0.05": "0.76&4.02"})):
     x = json.load(open(S + f"references_{q}.json")); check(f"r = {q}w, whole fault", whole, x["fault3k"])
@@ -147,4 +147,17 @@ row("windows outside the envelope, training, %", "2.0&2.0&2.0&2.0", (100 * EW.tr
 check("test, all arrays, %", "10.9", 100 * np.average(EW.test_outside, weights=EW.test_windows)); check("no-fault runs", "200", len(sc)); check("of these with a window falling faster than the envelope", "86", int(sc.below.sum()))
 for det, a in (("scan 1/99", "36&23"), ("trend 10/90", "37&18"), ("cusum", "19&33"), ("yoy", "17&30")): x = ER[ER.det == det].groupby("below").alarm.mean(); row(f"alarm share with and without such a window, {det}, %", a, [100 * x[True], 100 * x[False]])
 for k, a in (("AS11", "0.35&34&0.04&24"), ("AS13", "0.31&13&0.20&46"), ("AS14", "0.23&31&0.39&28"), ("AS33", "1.00&8&0.31&16")): x = sc[sc.array == k].groupby("below").alarm.agg(["mean", "size"]); row(f"Table S6, {k}", a, [x.loc[True, "mean"], x.loc[True, "size"], x.loc[False, "mean"], x.loc[False, "size"]])
+print("== Detectors with a fixed memory (supplement, Section S2)")
+
+
+def shift(c, rm, rp, r):
+    """shift of the mean score of sum_i c_i y_(t-i), c_0 the newest point, beyond normal drift (Theorem S2), noise level 1"""
+    c = np.asarray(c, float); C = np.cumsum(c)[:-1]; assert (C >= -1e-12).all() or (C <= 1e-12).all()          # one sign: the rising base is the best one
+    return ((C * (rp - r)).sum() - np.maximum(rp * C, -rm * C).sum()) / np.linalg.norm(c)
+
+
+wS = np.sqrt(6 * np.log(1e4) / 40 ** 3) / (2 - np.sqrt(2)); check("drift width of Table II at r = 2w", "0.0502", wS)
+ramp = -(np.arange(50) - 24.5)[::-1]; chart = np.r_[-np.ones(25) / 25, (1 / 20) * (1 - 1 / 20) ** np.arange(4000)]; chart[25:] /= chart[25:].sum()
+check("shift of the mean score, slope window of 50 points", "5.1", shift(ramp, 0.0, wS, 2 * wS)); check("adaptive chart (weight 1/20, 25 points)", "6.3", shift(chart, 0.0, wS, 2 * wS))
+check("sqrt(2 log gamma), gamma 1e4", "4.3", np.sqrt(2 * np.log(1e4))); check("gamma 1e12", "7.4", np.sqrt(2 * np.log(1e12)))
 print(f"\n{n[0]} checks agree with the paper, {n[1]} do not."); sys.exit(1 if n[1] else 0)

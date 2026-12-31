@@ -88,7 +88,7 @@ Step 3 also treats the further streams of step 2 when they are present; they are
 | Level jumps (Theorem S1) | `simulation/level_jumps.py` | `level_jumps.csv` |
 | Table S1, gated, frozen and ungated references (Theorem S3) | `simulation/references.py` | `references_output.txt` |
 
-The algorithm box and Table I contain no data. Theorem S2 (scores with a fixed memory) has no experiment of its own.
+The algorithm box and Table I contain no data. The numerical check of Theorem S2 (detectors with a fixed memory) is computed in `check_paper.py`.
 
 ## The experiments and why they are there
 
