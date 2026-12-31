@@ -1,5 +1,6 @@
 """Every number that the paper and its supplement report from an experiment, recomputed from the result files.
-Section, figure and table numbers are those of the revised manuscript (12 pages, supplement of 6 pages).
+Section, figure and table numbers are those of the revised manuscript. Some checks cover saved results whose tables are not
+printed in the supplement; their labels say where the numbers are saved.
 Usage: python3 check_paper.py results      (saved results)      python3 check_paper.py rerun      (your own rerun)
 Prints one line per number or table row and stops with an error if one does not match at the precision printed in the paper."""
 import json, sys
@@ -27,7 +28,7 @@ g = json.load(open(S + "lemma1.json"))
 check("cases", "27", g["n"]); check("largest error of the leading term, %", "8.5", 100 * g["max_lead"]); check("the same at k = 47, %", "3.4", 100 * g["lead_at_k47"])
 check("with the correction, %", "0.93", 100 * g["max_corr"]); check("spread over envelopes", (0, 1e-12), g["spread_asym"])
 
-print("== The law and the price (Section VI-A, Fig. 3)")
+print("== The law and the price (Section VI-A, Fig. 2)")
 law = pd.DataFrame(json.load(open(S + "law.json"))); law["x"] = law["mean"] / law.kstar
 for gam, lo, hi in ((1e4, "1.15", "1.16"), (1e6, "1.11", "1.12"), (1e8, "1.08", "1.09")):
     x = law[law.gamma == gam].x; check(f"delay / k*, gamma {gam:.0e}, smallest", lo, x.min()); check(f"delay / k*, gamma {gam:.0e}, largest", hi, x.max())
@@ -113,10 +114,10 @@ soil 0.5%/d|1.00 1.00 1.00 46&1.00 1.00 1.00 43&1.00 1.00 1.00 38&1.00 1.00 1.00
 step 5%|0.24 0.00 0.68 94&0.34 0.15 0.71 59&0.43 0.10 0.76 32&0.86 0.54 1.00 212&0.32 0.00 0.75 64&0.39 0.12 1.00 113
 step 10%|0.37 0.02 1.00 7&0.62 0.36 1.00 28&0.66 0.32 0.96 14&1.00 1.00 1.00 134&0.54 0.17 1.00 6&0.81 0.31 1.00 48"""
 for l in TV.split("\n"):
-    f, a = l.split("|"); row("Table S4, " + f, "&".join(a.replace("&", " ").split()), [x for c in C for x in (me.loc[f, c], lo.loc[f, c], hi.loc[f, c], md.loc[f, c])])
+    f, a = l.split("|"); row("training thresholds (Section S5; full table in pv_tables.txt), " + f, "&".join(a.replace("&", " ").split()), [x for c in C for x in (me.loc[f, c], lo.loc[f, c], hi.loc[f, c], md.loc[f, c])])
 check("no fault, training thresholds, smallest mean share, %", "3", 100 * me.loc["none", C].min()); check("largest mean share, %", "25", 100 * me.loc["none", C].max()); check("largest share on one array, %", "57", 100 * hi.loc["none", C].max())
 X = sh(ix).groupby(["fault", "det"]).mean().unstack()
-for f, a in (("none", "0.50&0.52&0.62&0.23&0.23&0.46"), ("deg 5%/yr", "0.50&0.52&0.62&0.44&0.25&0.50"), ("soil 0.1%/d", "0.60&0.72&0.79&1.00&0.55&0.92"), ("soil 0.2%/d", "0.84&1.00&1.00&1.00&0.82&0.99"), ("soil 0.5%/d", "1.00&1.00&1.00&1.00&0.96&1.00")): row("Table S5, " + f, a, X.loc[f, C].tolist())
+for f, a in (("none", "0.50&0.52&0.62&0.23&0.23&0.46"), ("deg 5%/yr", "0.50&0.52&0.62&0.44&0.25&0.50"), ("soil 0.1%/d", "0.60&0.72&0.79&1.00&0.55&0.92"), ("soil 0.2%/d", "0.84&1.00&1.00&1.00&0.82&0.99"), ("soil 0.5%/d", "1.00&1.00&1.00&1.00&0.96&1.00")): row("further streams (Section S5; full table in pv_tables.txt), " + f, a, X.loc[f, C].tolist())
 check("further streams, no fault, smallest share, %", "23", 100 * X.loc["none", C].min()); check("largest share, %", "62", 100 * X.loc["none", C].max())
 print("== Price of tolerance on measured noise (Section VI-B, Table III; supplement, Table S2)")
 PS = json.load(open(V + "price_summary_181.json")); PR = pd.DataFrame(PS["rows"]); PP = pd.DataFrame(PS["price"]); QS = [1.5, 2.0, 4.0, 8.0]
@@ -141,12 +142,12 @@ for k, (thr, *lines) in TS2.items():
     for b, a in zip(("A falling", "B constant", "C least favourable"), lines):
         u = h[h.base == b].sort_values("ratio"); row(f"Table S2, {k}, base {b[0]}, observed and predicted", "&".join(a.split()), [x for o, p in zip(u.median_delay, u.predicted) for x in (o, p)])
 
-print("== Drift outside the envelope (Section VI-C; supplement, Table S6)")
+print("== Drift outside the envelope (Section VI-C; supplement, Table S4)")
 EW = pd.read_csv(V + "envelope_windows.csv").set_index("array"); ER = pd.read_csv(V + "envelope_runs.csv"); sc = ER[ER.det == "scan 1/99"]
 row("windows outside the envelope, training, %", "2.0&2.0&2.0&2.0", (100 * EW.train_outside).tolist()); row("test, %", "15.7&2.4&19.7&4.6", (100 * EW.test_outside).tolist()); row("test, below, %", "6.5&1.1&5.4&1.5", (100 * EW.test_below).tolist())
 check("test, all arrays, %", "10.9", 100 * np.average(EW.test_outside, weights=EW.test_windows)); check("no-fault runs", "200", len(sc)); check("of these with a window falling faster than the envelope", "86", int(sc.below.sum()))
 for det, a in (("scan 1/99", "36&23"), ("trend 10/90", "37&18"), ("cusum", "19&33"), ("yoy", "17&30")): x = ER[ER.det == det].groupby("below").alarm.mean(); row(f"alarm share with and without such a window, {det}, %", a, [100 * x[True], 100 * x[False]])
-for k, a in (("AS11", "0.35&34&0.04&24"), ("AS13", "0.31&13&0.20&46"), ("AS14", "0.23&31&0.39&28"), ("AS33", "1.00&8&0.31&16")): x = sc[sc.array == k].groupby("below").alarm.agg(["mean", "size"]); row(f"Table S6, {k}", a, [x.loc[True, "mean"], x.loc[True, "size"], x.loc[False, "mean"], x.loc[False, "size"]])
+for k, a in (("AS11", "0.35&34&0.04&24"), ("AS13", "0.31&13&0.20&46"), ("AS14", "0.23&31&0.39&28"), ("AS33", "1.00&8&0.31&16")): x = sc[sc.array == k].groupby("below").alarm.agg(["mean", "size"]); row(f"Table S4, {k}", a, [x.loc[True, "mean"], x.loc[True, "size"], x.loc[False, "mean"], x.loc[False, "size"]])
 print("== Detectors with a fixed memory (supplement, Section S2)")
 
 

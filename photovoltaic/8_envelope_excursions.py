@@ -1,4 +1,4 @@
-"""Step 8, drift outside the envelope (Section VI-C; supplement, Table S6).
+"""Step 8, drift outside the envelope (Section VI-C; supplement, Table S4).
 
 Share of 90-day windows whose least-squares slope lies outside the 1/99 envelope of step 3, in the training period (2 % by
 construction) and in the test period of the four Alice Springs arrays; and the share of the no-fault runs of step 4 with an

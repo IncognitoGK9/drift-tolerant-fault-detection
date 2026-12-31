@@ -71,9 +71,9 @@ Step 3 also treats the further streams of step 2 when they are present; they are
 
 | Result in the paper | Script | Saved result |
 |---|---|---|
-| Figs. 1 and 2, closest normal path and its gap | `figures/fig2_twin.py` | `results/figures/fig_vtwin_*.png` |
-| Fig. 3(a), delay against the law | `simulation/law.py`, `figures/fig3_law.py` | `results/simulation/law.json` |
-| Fig. 3(b), price of tolerance in simulation | `simulation/price_of_tolerance.py`, `figures/fig3_law.py` | `price_of_tolerance.csv` |
+| Fig. 1, closest normal path | `figures/fig2_twin.py` | `results/figures/fig_vtwin_a.png` (the gap, `fig_vtwin_b.png`, is not printed) |
+| Fig. 2(a), delay against the law | `simulation/law.py`, `figures/fig3_law.py` | `results/simulation/law.json` |
+| Fig. 2(b), price of tolerance in simulation | `simulation/price_of_tolerance.py`, `figures/fig3_law.py` | `price_of_tolerance.csv` |
 | Lemma 1 in 27 cases | `simulation/lemma1.py` | `lemma1.json` |
 | Efficiency of the 12 shapes | `simulation/efficiency_range.py` | `efficiency_range_output.txt` |
 | Exact thresholds, false alarms | `simulation/detectors.c`, `false_alarms.py` | `noise_runs/`, `false_alarms_output.txt` |
@@ -83,8 +83,8 @@ Step 3 also treats the further streams of step 2 when they are present; they are
 | Table III and Table S2, price of tolerance on measured noise | `photovoltaic/7_price_on_measured_noise.py` | `results/photovoltaic/price_summary_*.json`, `price_runs_*.csv.gz` |
 | Table IV, predicted and observed days | `photovoltaic/6_predicted_days.py` | `predicted_days.txt` |
 | Width and noise level of the solar streams | `photovoltaic/` steps 1 to 4 | `envelope_by_stream.csv`, `width_without_model.csv`, `narrower_envelope.csv` |
-| Tables S3 to S5, faults added to measured output | `photovoltaic/4_faults.py`, `5_tables.py` | `pv_runs.csv.gz`, `pv_tables.txt` |
-| Table S6, drift outside the envelope | `photovoltaic/8_envelope_excursions.py` | `envelope_windows.csv`, `envelope_runs.csv`, `envelope_output.txt` |
+| Table S3 and Section S5, faults added to measured output | `photovoltaic/4_faults.py`, `5_tables.py` | `pv_runs.csv.gz`, `pv_tables.txt` (also holds the tables with training thresholds and for the 24 further streams, which the supplement gives in words) |
+| Table S4, drift outside the envelope | `photovoltaic/8_envelope_excursions.py` | `envelope_windows.csv`, `envelope_runs.csv`, `envelope_output.txt` |
 | Level jumps (Theorem S1) | `simulation/level_jumps.py` | `level_jumps.csv` |
 | Table S1, gated, frozen and ungated references (Theorem S3) | `simulation/references.py` | `references_output.txt` |
 
@@ -95,8 +95,8 @@ The algorithm box and Table I contain no data. The numerical check of Theorem S2
 1. **Checks of the theory** (`simulation/`). The exact quadratic program for the nearest normal path is compared with the closed form of Lemma 1. The scan is run on the least favourable stream at three false-alarm levels to see how close its delay comes to `k*`, and with and without drift to see the price of tolerance.
 2. **Detectors at equal false-alarm probability** (Table II). Seven detectors are given the exact threshold at which half of the pure-noise runs raise an alarm, so that their delays can be compared fairly.
 3. **Price of tolerance on measured noise** (step 7, Table III). Simulated Gaussian noise is replaced by the measured residuals of four solar arrays, with their slow trend removed. A drift inside a known envelope and a ramp fault are added. The delays on a base that does not use the drift allowance and on the least favourable base are compared; their ratio should equal the price of tolerance, whatever the threshold and the noise level, and the naive margin predicts a clearly smaller ratio. The protocol was fixed before the run. The drift and the faults are synthetic, so the experiment shows that the law survives real noise, not how often real drift is least favourable.
-4. **Faults added to measured output** (steps 1 to 6, Tables IV and S3 to S5). The real drift is kept, the envelope is estimated on the first 60 % of each stream, and faults in physical units are added to the rest. The results are mixed and are reported as they are: faults faster than the envelope are found at the predicted time, slower ones are often missed, false alarms are about three times the target, and a year-on-year chart finds at least as many faults as the scan.
-5. **Drift outside the envelope** (step 8, Table S6). Tests whether the false alarms of point 4 come from drift in the test period that the training period did not contain. They do in part.
+4. **Faults added to measured output** (steps 1 to 6, Tables IV and S3). The real drift is kept, the envelope is estimated on the first 60 % of each stream, and faults in physical units are added to the rest. The results are mixed and are reported as they are: faults faster than the envelope are found at the predicted time, slower ones are often missed, false alarms are about three times the target, and a year-on-year chart finds at least as many faults as the scan.
+5. **Drift outside the envelope** (step 8, Table S4). Tests whether the false alarms of point 4 come from drift in the test period that the training period did not contain. They do in part.
 
 ## Solar data
 
