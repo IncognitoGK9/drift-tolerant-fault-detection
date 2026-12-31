@@ -1,6 +1,6 @@
-"""Level jumps (Theorem 4): the delay of the band scan against that of the scan without jumps.
+"""Level jumps (Theorem S1): the delay of the band scan against that of the scan without jumps.
 Noise level 1, rho_- = rho_+ = 0.015 (w = 0.03), r = 3w, jump allowance Lambda = 1.8 (0.9 each way), so n* = Lambda / (r - w) = 30.
-For every lag up to 220 the template is the residual of the relaxed problem of Theorem 4 on a window that starts 150 steps before
+For every lag up to 220 the template is the residual of the relaxed problem of Theorem S1 on a window that starts 150 steps before
 the assumed onset (cvxpy, Clarabel), centred by the largest value over all normal paths of the window (linear programme, HiGHS).
 2,000 runs; threshold sqrt(2 log(4 gamma J)). Lambda = 0 is the scan without jumps."""
 import os, time

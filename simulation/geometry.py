@@ -37,7 +37,7 @@ def sampled_v_cost(n, r, w, I=1.0):
     post = -c + m * np.arange(1, n + 1)                                           # t = 1 .. n
     return float((pre ** 2).sum() + (post ** 2).sum()), L
 
-# ---------------------------------------------------------------- lower bound for finite gamma (proof of Theorem 2)
+# ---------------------------------------------------------------- lower bound for finite gamma (proof of Theorem 1)
 def finite_lower_bound(gamma, r, w, hist=0, I=1.0, nmax=None):
     """max over n and l of  n * (1 - e^l * delta - Phibar((l-G_n)/sqrt(2 G_n)))   with
        G_n = (I/2) * cost(V_n),  K = n + ceil(c/w),  delta = ln2 / floor((2 gamma - c/w)/K)."""
