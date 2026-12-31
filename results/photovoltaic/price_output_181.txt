@@ -1,0 +1,12 @@
+AS11 {'days': 5298, 'noise_level_pct': 3.4477941452674092, 'phi': 0.43358227296247037, 'runs': 141}
+AS13 {'days': 5352, 'noise_level_pct': 4.605013657086706, 'phi': 0.5038474982052125, 'runs': 142}
+AS14 {'days': 5332, 'noise_level_pct': 5.393325972548787, 'phi': 0.7109662658172201, 'runs': 142}
+AS33 {'days': 3551, 'noise_level_pct': 3.1322231887749252, 'phi': 0.4773971745683557, 'runs': 82}
+scan r/w 1.5 C/A obs 2.93 [2.90, 3.05] pred 3.10 (margin 2.08) | B/A obs 1.68 [1.66, 1.74] pred 1.78
+scan r/w 2.0 C/A obs 2.18 [2.11, 2.24] pred 2.27 (margin 1.59) | B/A obs 1.50 [1.49, 1.55] pred 1.59
+scan r/w 4.0 C/A obs 1.45 [1.45, 1.57] pred 1.59 (margin 1.21) | B/A obs 1.27 [1.23, 1.33] pred 1.34
+scan r/w 8.0 C/A obs 1.21 [1.21, 1.31] pred 1.34 (margin 1.09) | B/A obs 1.14 [1.14, 1.15] pred 1.21
+trend r/w 1.5 C/A obs 2.74 [2.68, 2.88] pred 3.10 (margin 2.08) | B/A obs 1.62 [1.58, 1.70] pred 1.78
+trend r/w 2.0 C/A obs 2.03 [2.03, 2.12] pred 2.27 (margin 1.59) | B/A obs 1.46 [1.43, 1.52] pred 1.59
+trend r/w 4.0 C/A obs 1.39 [1.39, 1.48] pred 1.59 (margin 1.21) | B/A obs 1.22 [1.22, 1.27] pred 1.34
+trend r/w 8.0 C/A obs 1.20 [1.20, 1.29] pred 1.34 (margin 1.09) | B/A obs 1.07 [1.07, 1.14] pred 1.21

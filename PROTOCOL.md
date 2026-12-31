@@ -29,3 +29,21 @@ Tracker gain 0.1; speed caps 0.5, 0.1 and 0.05; alarm level 4.69; gate level = 9
 - Last 40 %: runs of 365 days with onsets every 30 valid days. Faults: ramps of 2 and 5 % per year and 0.05, 0.1, 0.2 and 0.5 % per day; steps of 3, 5 and 10 %; no fault; and a ramp of 0.01 % per year as a check (it must not change the alarm share, and it does not).
 - Thresholds: (a) the largest value in the training period; (b) the 90 % quantile of the largest values of those no-fault runs of the same stream that do not overlap the tested run.
 - Fixed after a first look at the data: the narrower envelope, the outage rule at half of the expected value (one array, AS33, has almost a year of dead output in the test period), and threshold (b). An earlier version of (b) used all no-fault runs of the stream. Overlapping runs share their largest value, so any fault, however small, then set off a whole group of runs. That version is not used.
+
+## 6. Price of tolerance on measured noise (Section VI-B, Table III, `photovoltaic/7_price_on_measured_noise.py`)
+This protocol was written before the experiment was run and was not changed afterwards.
+- Question: on real measurement noise, does the delay of the scan grow with the tolerated drift as the theory predicts, that is, with the effective rate r - sqrt(r a) on a base that rises by a per step in cone coordinates?
+- Data: the four arrays in Alice Springs after steps 1 and 3; daily log index in per cent; outage days and dead days (index below -69.3) removed, as in step 4. The whole record of each array is used.
+- Noise: the centred moving median over 181 valid days (at least 60 days in the window) is subtracted within each jump-free segment, so that the only drift is the one that is added. The series is divided by its long-run noise level, computed as in step 3. All rates below are in noise units per day.
+- Envelope: rho_- = rho_+ = 0.025, so w = 0.05.
+- Normal bases, in cone coordinates z = y + rho_- t: (A) level falling at full speed, slope 0; (B) constant level, slope w/2; (C) least favourable base, slope w, the level rising at full speed before and after the onset. Inside the window of the matched template, C is the base of the V twin.
+- Faults: ramps with r/w = 1.5, 2, 4 and 8 from the day after the onset. Onsets every 30 valid days from day 730 to 366 days before the end; each run is followed for 365 days.
+- Detectors: the scan with 12 shapes and lags 1 to 512; the trend scan with windows of 3 to 512 days.
+- Thresholds: the target is an alarm in 10 % of the no-fault runs on the worst normal path (A). Each run is judged by the 90 % quantile of the largest values of those no-fault runs on base A of the same array whose onsets are more than 455 days away.
+- Reported: for each array, base, rate and detector, the share of runs with an alarm and the median delay. Tests: (1) the ratio of the median delays on bases C and A, and B and A, against (1 - sqrt(w/r))^(-2/3) and (1 - sqrt(w/(2r)))^(-2/3), which do not depend on the threshold or the noise level, with the prediction of the naive margin (1 - w/r)^(-2/3) beside them; (2) the median delay against the lag at which the mean of the scan reaches the median threshold x, (3 x^2 / (r - sqrt(r a))^2)^(1/3); (3) the share of no-fault runs with an alarm on bases B and C.
+- Runs overlap, so shares and medians are descriptive. Intervals: bootstrap over the runs of an array in blocks of 13 consecutive onsets, 2,000 resamples, seed 20261230.
+- Robustness, fixed in advance: the experiment is repeated with detrending windows of 91 and 365 days. The 181-day result is the main one.
+
+## 7. Drift outside the envelope (Section VI-C, supplementary table, `photovoltaic/8_envelope_excursions.py`)
+- For the 1/99 envelope of section 5: the share of 90-day windows whose least-squares slope lies outside the envelope, in the training period (2 % by construction) and in the test period of the four arrays in Alice Springs. Windows and slopes are computed as in step 3.
+- The no-fault runs of section 5 (threshold (b), target 10 %) are split by whether the run contains a 90-day window that falls faster than rho_-, and the share with an alarm is given for each part and each detector.

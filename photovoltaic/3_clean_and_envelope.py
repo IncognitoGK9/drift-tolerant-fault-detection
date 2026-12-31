@@ -72,4 +72,5 @@ for f in sorted(glob.glob(os.path.join(WORK, "index_*.csv"))):
     if y.notna().sum() >= 400: rows.append(analyse(os.path.basename(f)[6:-4], y))
 R = pd.DataFrame(rows); R.to_csv(os.path.join(OUT, "envelope_by_stream.csv"), index=False, float_format="%.4g"); print(R.round(3).to_string(index=False))
 rows = [analyse(os.path.basename(f)[8:-4], index(f), save=False) for f in sorted(glob.glob(os.path.join(WORK, "nomodel_*.csv")))]
-R = pd.DataFrame(rows); R["width_pct_per_month"] = R.rho_minus_pct_per_month + R.rho_plus_pct_per_month; R.to_csv(os.path.join(OUT, "width_without_model.csv"), index=False, float_format="%.4g"); print(R.round(3).to_string(index=False))
+if rows:                                                               # absent when step 2 was not run
+    R = pd.DataFrame(rows); R["width_pct_per_month"] = R.rho_minus_pct_per_month + R.rho_plus_pct_per_month; R.to_csv(os.path.join(OUT, "width_without_model.csv"), index=False, float_format="%.4g"); print(R.round(3).to_string(index=False))

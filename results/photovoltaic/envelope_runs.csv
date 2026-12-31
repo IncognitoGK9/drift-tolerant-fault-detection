@@ -1,0 +1,801 @@
+array,det,onset,alarm,below,above,share_below
+AS11,scan 1/99,3205,False,True,True,0.12186379928315412
+AS11,scan 1/99,3235,False,True,True,0.12186379928315412
+AS11,scan 1/99,3265,False,True,True,0.08602150537634409
+AS11,scan 1/99,3295,False,True,True,0.036231884057971016
+AS11,scan 1/99,3325,False,False,True,0.0
+AS11,scan 1/99,3355,False,False,True,0.0
+AS11,scan 1/99,3385,False,False,True,0.0
+AS11,scan 1/99,3415,False,False,True,0.0
+AS11,scan 1/99,3445,False,False,True,0.0
+AS11,scan 1/99,3475,False,False,False,0.0
+AS11,scan 1/99,3505,False,False,False,0.0
+AS11,scan 1/99,3535,False,False,False,0.0
+AS11,scan 1/99,3565,False,False,False,0.0
+AS11,scan 1/99,3595,False,False,False,0.0
+AS11,scan 1/99,3625,False,False,False,0.0
+AS11,scan 1/99,3655,False,False,False,0.0
+AS11,scan 1/99,3685,False,False,False,0.0
+AS11,scan 1/99,3715,False,True,False,0.05217391304347826
+AS11,scan 1/99,3745,False,True,False,0.05217391304347826
+AS11,scan 1/99,3775,False,True,False,0.0425531914893617
+AS11,scan 1/99,3805,False,True,False,0.03508771929824561
+AS11,scan 1/99,3835,False,True,False,0.029850746268656716
+AS11,scan 1/99,3865,False,True,True,0.029411764705882353
+AS11,scan 1/99,3895,False,True,True,0.025974025974025976
+AS11,scan 1/99,3925,False,True,True,0.022988505747126436
+AS11,scan 1/99,3955,False,True,True,0.020066889632107024
+AS11,scan 1/99,3985,False,False,True,0.0
+AS11,scan 1/99,4015,True,False,True,0.0
+AS11,scan 1/99,4045,True,True,True,0.10034602076124567
+AS11,scan 1/99,4075,True,True,True,0.19377162629757785
+AS11,scan 1/99,4105,True,True,True,0.19377162629757785
+AS11,scan 1/99,4135,True,True,True,0.19377162629757785
+AS11,scan 1/99,4165,True,True,True,0.19310344827586207
+AS11,scan 1/99,4195,True,True,False,0.19310344827586207
+AS11,scan 1/99,4225,True,True,True,0.19310344827586207
+AS11,scan 1/99,4255,True,True,True,0.19310344827586207
+AS11,scan 1/99,4285,True,True,True,0.19047619047619047
+AS11,scan 1/99,4315,True,True,True,0.11743772241992882
+AS11,scan 1/99,4345,True,True,True,0.010676156583629894
+AS11,scan 1/99,4375,True,True,True,0.046263345195729534
+AS11,scan 1/99,4405,False,True,True,0.09507042253521127
+AS11,scan 1/99,4435,False,True,True,0.09473684210526316
+AS11,scan 1/99,4465,False,True,True,0.09473684210526316
+AS11,scan 1/99,4495,False,True,True,0.09473684210526316
+AS11,scan 1/99,4525,False,True,False,0.09507042253521127
+AS11,scan 1/99,4555,False,True,False,0.09507042253521127
+AS11,scan 1/99,4585,False,True,True,0.09507042253521127
+AS11,scan 1/99,4615,False,True,True,0.09507042253521127
+AS11,scan 1/99,4645,False,True,True,0.07142857142857142
+AS11,scan 1/99,4675,False,False,True,0.0
+AS11,scan 1/99,4705,False,False,True,0.0
+AS11,scan 1/99,4735,False,False,True,0.0
+AS11,scan 1/99,4765,False,False,True,0.0
+AS11,scan 1/99,4795,False,False,True,0.0
+AS11,scan 1/99,4825,False,False,True,0.0
+AS11,scan 1/99,4855,False,False,True,0.0
+AS11,scan 1/99,4885,False,False,False,0.0
+AS11,scan 1/99,4915,False,False,False,0.0
+AS11,trend 10/90,3205,False,True,True,0.12186379928315412
+AS11,trend 10/90,3235,False,True,True,0.12186379928315412
+AS11,trend 10/90,3265,False,True,True,0.08602150537634409
+AS11,trend 10/90,3295,False,True,True,0.036231884057971016
+AS11,trend 10/90,3325,False,False,True,0.0
+AS11,trend 10/90,3355,False,False,True,0.0
+AS11,trend 10/90,3385,False,False,True,0.0
+AS11,trend 10/90,3415,False,False,True,0.0
+AS11,trend 10/90,3445,False,False,True,0.0
+AS11,trend 10/90,3475,False,False,False,0.0
+AS11,trend 10/90,3505,False,False,False,0.0
+AS11,trend 10/90,3535,False,False,False,0.0
+AS11,trend 10/90,3565,False,False,False,0.0
+AS11,trend 10/90,3595,False,False,False,0.0
+AS11,trend 10/90,3625,False,False,False,0.0
+AS11,trend 10/90,3655,False,False,False,0.0
+AS11,trend 10/90,3685,False,False,False,0.0
+AS11,trend 10/90,3715,False,True,False,0.05217391304347826
+AS11,trend 10/90,3745,False,True,False,0.05217391304347826
+AS11,trend 10/90,3775,False,True,False,0.0425531914893617
+AS11,trend 10/90,3805,False,True,False,0.03508771929824561
+AS11,trend 10/90,3835,False,True,False,0.029850746268656716
+AS11,trend 10/90,3865,False,True,True,0.029411764705882353
+AS11,trend 10/90,3895,False,True,True,0.025974025974025976
+AS11,trend 10/90,3925,False,True,True,0.022988505747126436
+AS11,trend 10/90,3955,False,True,True,0.020066889632107024
+AS11,trend 10/90,3985,False,False,True,0.0
+AS11,trend 10/90,4015,False,False,True,0.0
+AS11,trend 10/90,4045,False,True,True,0.10034602076124567
+AS11,trend 10/90,4075,True,True,True,0.19377162629757785
+AS11,trend 10/90,4105,True,True,True,0.19377162629757785
+AS11,trend 10/90,4135,True,True,True,0.19377162629757785
+AS11,trend 10/90,4165,True,True,True,0.19310344827586207
+AS11,trend 10/90,4195,True,True,False,0.19310344827586207
+AS11,trend 10/90,4225,True,True,True,0.19310344827586207
+AS11,trend 10/90,4255,True,True,True,0.19310344827586207
+AS11,trend 10/90,4285,True,True,True,0.19047619047619047
+AS11,trend 10/90,4315,True,True,True,0.11743772241992882
+AS11,trend 10/90,4345,True,True,True,0.010676156583629894
+AS11,trend 10/90,4375,True,True,True,0.046263345195729534
+AS11,trend 10/90,4405,True,True,True,0.09507042253521127
+AS11,trend 10/90,4435,True,True,True,0.09473684210526316
+AS11,trend 10/90,4465,False,True,True,0.09473684210526316
+AS11,trend 10/90,4495,False,True,True,0.09473684210526316
+AS11,trend 10/90,4525,False,True,False,0.09507042253521127
+AS11,trend 10/90,4555,False,True,False,0.09507042253521127
+AS11,trend 10/90,4585,False,True,True,0.09507042253521127
+AS11,trend 10/90,4615,False,True,True,0.09507042253521127
+AS11,trend 10/90,4645,False,True,True,0.07142857142857142
+AS11,trend 10/90,4675,False,False,True,0.0
+AS11,trend 10/90,4705,False,False,True,0.0
+AS11,trend 10/90,4735,False,False,True,0.0
+AS11,trend 10/90,4765,False,False,True,0.0
+AS11,trend 10/90,4795,False,False,True,0.0
+AS11,trend 10/90,4825,False,False,True,0.0
+AS11,trend 10/90,4855,False,False,True,0.0
+AS11,trend 10/90,4885,False,False,False,0.0
+AS11,trend 10/90,4915,False,False,False,0.0
+AS11,yoy,3205,True,True,True,0.12186379928315412
+AS11,yoy,3235,True,True,True,0.12186379928315412
+AS11,yoy,3265,True,True,True,0.08602150537634409
+AS11,yoy,3295,True,True,True,0.036231884057971016
+AS11,yoy,3325,True,False,True,0.0
+AS11,yoy,3355,True,False,True,0.0
+AS11,yoy,3385,True,False,True,0.0
+AS11,yoy,3415,True,False,True,0.0
+AS11,yoy,3445,True,False,True,0.0
+AS11,yoy,3475,False,False,False,0.0
+AS11,yoy,3505,False,False,False,0.0
+AS11,yoy,3535,False,False,False,0.0
+AS11,yoy,3565,False,False,False,0.0
+AS11,yoy,3595,False,False,False,0.0
+AS11,yoy,3625,False,False,False,0.0
+AS11,yoy,3655,False,False,False,0.0
+AS11,yoy,3685,False,False,False,0.0
+AS11,yoy,3715,False,True,False,0.05217391304347826
+AS11,yoy,3745,False,True,False,0.05217391304347826
+AS11,yoy,3775,False,True,False,0.0425531914893617
+AS11,yoy,3805,False,True,False,0.03508771929824561
+AS11,yoy,3835,False,True,False,0.029850746268656716
+AS11,yoy,3865,False,True,True,0.029411764705882353
+AS11,yoy,3895,False,True,True,0.025974025974025976
+AS11,yoy,3925,False,True,True,0.022988505747126436
+AS11,yoy,3955,False,True,True,0.020066889632107024
+AS11,yoy,3985,False,False,True,0.0
+AS11,yoy,4015,False,False,True,0.0
+AS11,yoy,4045,False,True,True,0.10034602076124567
+AS11,yoy,4075,False,True,True,0.19377162629757785
+AS11,yoy,4105,False,True,True,0.19377162629757785
+AS11,yoy,4135,False,True,True,0.19377162629757785
+AS11,yoy,4165,False,True,True,0.19310344827586207
+AS11,yoy,4195,False,True,False,0.19310344827586207
+AS11,yoy,4225,False,True,True,0.19310344827586207
+AS11,yoy,4255,False,True,True,0.19310344827586207
+AS11,yoy,4285,False,True,True,0.19047619047619047
+AS11,yoy,4315,False,True,True,0.11743772241992882
+AS11,yoy,4345,False,True,True,0.010676156583629894
+AS11,yoy,4375,False,True,True,0.046263345195729534
+AS11,yoy,4405,False,True,True,0.09507042253521127
+AS11,yoy,4435,False,True,True,0.09473684210526316
+AS11,yoy,4465,False,True,True,0.09473684210526316
+AS11,yoy,4495,False,True,True,0.09473684210526316
+AS11,yoy,4525,False,True,False,0.09507042253521127
+AS11,yoy,4555,False,True,False,0.09507042253521127
+AS11,yoy,4585,False,True,True,0.09507042253521127
+AS11,yoy,4615,False,True,True,0.09507042253521127
+AS11,yoy,4645,False,True,True,0.07142857142857142
+AS11,yoy,4675,False,False,True,0.0
+AS11,yoy,4705,False,False,True,0.0
+AS11,yoy,4735,False,False,True,0.0
+AS11,yoy,4765,False,False,True,0.0
+AS11,yoy,4795,False,False,True,0.0
+AS11,yoy,4825,False,False,True,0.0
+AS11,yoy,4855,False,False,True,0.0
+AS11,yoy,4885,False,False,False,0.0
+AS11,yoy,4915,False,False,False,0.0
+AS11,cusum,3205,True,True,True,0.12186379928315412
+AS11,cusum,3235,True,True,True,0.12186379928315412
+AS11,cusum,3265,True,True,True,0.08602150537634409
+AS11,cusum,3295,True,True,True,0.036231884057971016
+AS11,cusum,3325,True,False,True,0.0
+AS11,cusum,3355,True,False,True,0.0
+AS11,cusum,3385,True,False,True,0.0
+AS11,cusum,3415,False,False,True,0.0
+AS11,cusum,3445,False,False,True,0.0
+AS11,cusum,3475,True,False,False,0.0
+AS11,cusum,3505,True,False,False,0.0
+AS11,cusum,3535,True,False,False,0.0
+AS11,cusum,3565,True,False,False,0.0
+AS11,cusum,3595,True,False,False,0.0
+AS11,cusum,3625,True,False,False,0.0
+AS11,cusum,3655,False,False,False,0.0
+AS11,cusum,3685,False,False,False,0.0
+AS11,cusum,3715,False,True,False,0.05217391304347826
+AS11,cusum,3745,False,True,False,0.05217391304347826
+AS11,cusum,3775,False,True,False,0.0425531914893617
+AS11,cusum,3805,False,True,False,0.03508771929824561
+AS11,cusum,3835,False,True,False,0.029850746268656716
+AS11,cusum,3865,False,True,True,0.029411764705882353
+AS11,cusum,3895,False,True,True,0.025974025974025976
+AS11,cusum,3925,False,True,True,0.022988505747126436
+AS11,cusum,3955,False,True,True,0.020066889632107024
+AS11,cusum,3985,False,False,True,0.0
+AS11,cusum,4015,False,False,True,0.0
+AS11,cusum,4045,False,True,True,0.10034602076124567
+AS11,cusum,4075,False,True,True,0.19377162629757785
+AS11,cusum,4105,False,True,True,0.19377162629757785
+AS11,cusum,4135,False,True,True,0.19377162629757785
+AS11,cusum,4165,False,True,True,0.19310344827586207
+AS11,cusum,4195,False,True,False,0.19310344827586207
+AS11,cusum,4225,False,True,True,0.19310344827586207
+AS11,cusum,4255,False,True,True,0.19310344827586207
+AS11,cusum,4285,False,True,True,0.19047619047619047
+AS11,cusum,4315,False,True,True,0.11743772241992882
+AS11,cusum,4345,False,True,True,0.010676156583629894
+AS11,cusum,4375,False,True,True,0.046263345195729534
+AS11,cusum,4405,False,True,True,0.09507042253521127
+AS11,cusum,4435,False,True,True,0.09473684210526316
+AS11,cusum,4465,False,True,True,0.09473684210526316
+AS11,cusum,4495,False,True,True,0.09473684210526316
+AS11,cusum,4525,False,True,False,0.09507042253521127
+AS11,cusum,4555,False,True,False,0.09507042253521127
+AS11,cusum,4585,False,True,True,0.09507042253521127
+AS11,cusum,4615,False,True,True,0.09507042253521127
+AS11,cusum,4645,False,True,True,0.07142857142857142
+AS11,cusum,4675,False,False,True,0.0
+AS11,cusum,4705,False,False,True,0.0
+AS11,cusum,4735,False,False,True,0.0
+AS11,cusum,4765,False,False,True,0.0
+AS11,cusum,4795,False,False,True,0.0
+AS11,cusum,4825,False,False,True,0.0
+AS11,cusum,4855,False,False,True,0.0
+AS11,cusum,4885,False,False,False,0.0
+AS11,cusum,4915,False,False,False,0.0
+AS13,scan 1/99,3217,True,True,True,0.02142857142857143
+AS13,scan 1/99,3247,True,True,True,0.021505376344086023
+AS13,scan 1/99,3277,True,True,True,0.021505376344086023
+AS13,scan 1/99,3307,True,True,True,0.021505376344086023
+AS13,scan 1/99,3337,True,False,True,0.0
+AS13,scan 1/99,3367,True,False,True,0.0
+AS13,scan 1/99,3397,True,False,True,0.0
+AS13,scan 1/99,3427,True,False,True,0.0
+AS13,scan 1/99,3457,True,False,True,0.0
+AS13,scan 1/99,3487,True,False,False,0.0
+AS13,scan 1/99,3517,True,False,False,0.0
+AS13,scan 1/99,3547,True,False,False,0.0
+AS13,scan 1/99,3577,True,False,False,0.0
+AS13,scan 1/99,3607,False,False,False,0.0
+AS13,scan 1/99,3637,False,False,False,0.0
+AS13,scan 1/99,3667,False,False,False,0.0
+AS13,scan 1/99,3697,False,False,False,0.0
+AS13,scan 1/99,3727,False,False,False,0.0
+AS13,scan 1/99,3757,False,False,False,0.0
+AS13,scan 1/99,3787,False,False,False,0.0
+AS13,scan 1/99,3817,False,False,False,0.0
+AS13,scan 1/99,3847,False,False,False,0.0
+AS13,scan 1/99,3877,False,False,True,0.0
+AS13,scan 1/99,3907,False,False,True,0.0
+AS13,scan 1/99,3937,False,False,True,0.0
+AS13,scan 1/99,3967,False,False,True,0.0
+AS13,scan 1/99,3997,False,False,True,0.0
+AS13,scan 1/99,4027,False,False,True,0.0
+AS13,scan 1/99,4057,False,False,True,0.0
+AS13,scan 1/99,4087,False,False,True,0.0
+AS13,scan 1/99,4117,False,True,True,0.07
+AS13,scan 1/99,4147,False,True,True,0.07
+AS13,scan 1/99,4177,False,True,False,0.07
+AS13,scan 1/99,4207,False,True,False,0.06965174129353234
+AS13,scan 1/99,4237,False,True,False,0.06698564593301436
+AS13,scan 1/99,4267,False,True,False,0.058577405857740586
+AS13,scan 1/99,4297,False,True,False,0.05204460966542751
+AS13,scan 1/99,4327,False,True,False,0.047619047619047616
+AS13,scan 1/99,4357,False,True,False,0.0498220640569395
+AS13,scan 1/99,4387,False,False,False,0.0
+AS13,scan 1/99,4417,False,False,False,0.0
+AS13,scan 1/99,4447,False,False,False,0.0
+AS13,scan 1/99,4477,False,False,False,0.0
+AS13,scan 1/99,4507,False,False,False,0.0
+AS13,scan 1/99,4537,False,False,False,0.0
+AS13,scan 1/99,4567,False,False,False,0.0
+AS13,scan 1/99,4597,False,False,False,0.0
+AS13,scan 1/99,4627,False,False,False,0.0
+AS13,scan 1/99,4657,False,False,False,0.0
+AS13,scan 1/99,4687,False,False,False,0.0
+AS13,scan 1/99,4717,False,False,False,0.0
+AS13,scan 1/99,4747,False,False,False,0.0
+AS13,scan 1/99,4777,False,False,False,0.0
+AS13,scan 1/99,4807,False,False,False,0.0
+AS13,scan 1/99,4837,False,False,False,0.0
+AS13,scan 1/99,4867,False,False,False,0.0
+AS13,scan 1/99,4897,False,False,False,0.0
+AS13,scan 1/99,4927,False,False,False,0.0
+AS13,scan 1/99,4957,False,False,False,0.0
+AS13,trend 10/90,3217,True,True,True,0.02142857142857143
+AS13,trend 10/90,3247,True,True,True,0.021505376344086023
+AS13,trend 10/90,3277,True,True,True,0.021505376344086023
+AS13,trend 10/90,3307,True,True,True,0.021505376344086023
+AS13,trend 10/90,3337,True,False,True,0.0
+AS13,trend 10/90,3367,True,False,True,0.0
+AS13,trend 10/90,3397,True,False,True,0.0
+AS13,trend 10/90,3427,True,False,True,0.0
+AS13,trend 10/90,3457,True,False,True,0.0
+AS13,trend 10/90,3487,False,False,False,0.0
+AS13,trend 10/90,3517,False,False,False,0.0
+AS13,trend 10/90,3547,False,False,False,0.0
+AS13,trend 10/90,3577,False,False,False,0.0
+AS13,trend 10/90,3607,False,False,False,0.0
+AS13,trend 10/90,3637,False,False,False,0.0
+AS13,trend 10/90,3667,False,False,False,0.0
+AS13,trend 10/90,3697,False,False,False,0.0
+AS13,trend 10/90,3727,False,False,False,0.0
+AS13,trend 10/90,3757,False,False,False,0.0
+AS13,trend 10/90,3787,False,False,False,0.0
+AS13,trend 10/90,3817,False,False,False,0.0
+AS13,trend 10/90,3847,False,False,False,0.0
+AS13,trend 10/90,3877,False,False,True,0.0
+AS13,trend 10/90,3907,False,False,True,0.0
+AS13,trend 10/90,3937,False,False,True,0.0
+AS13,trend 10/90,3967,False,False,True,0.0
+AS13,trend 10/90,3997,False,False,True,0.0
+AS13,trend 10/90,4027,False,False,True,0.0
+AS13,trend 10/90,4057,False,False,True,0.0
+AS13,trend 10/90,4087,False,False,True,0.0
+AS13,trend 10/90,4117,False,True,True,0.07
+AS13,trend 10/90,4147,False,True,True,0.07
+AS13,trend 10/90,4177,False,True,False,0.07
+AS13,trend 10/90,4207,False,True,False,0.06965174129353234
+AS13,trend 10/90,4237,False,True,False,0.06698564593301436
+AS13,trend 10/90,4267,False,True,False,0.058577405857740586
+AS13,trend 10/90,4297,False,True,False,0.05204460966542751
+AS13,trend 10/90,4327,False,True,False,0.047619047619047616
+AS13,trend 10/90,4357,False,True,False,0.0498220640569395
+AS13,trend 10/90,4387,False,False,False,0.0
+AS13,trend 10/90,4417,False,False,False,0.0
+AS13,trend 10/90,4447,False,False,False,0.0
+AS13,trend 10/90,4477,False,False,False,0.0
+AS13,trend 10/90,4507,False,False,False,0.0
+AS13,trend 10/90,4537,False,False,False,0.0
+AS13,trend 10/90,4567,False,False,False,0.0
+AS13,trend 10/90,4597,False,False,False,0.0
+AS13,trend 10/90,4627,False,False,False,0.0
+AS13,trend 10/90,4657,False,False,False,0.0
+AS13,trend 10/90,4687,False,False,False,0.0
+AS13,trend 10/90,4717,False,False,False,0.0
+AS13,trend 10/90,4747,False,False,False,0.0
+AS13,trend 10/90,4777,False,False,False,0.0
+AS13,trend 10/90,4807,False,False,False,0.0
+AS13,trend 10/90,4837,False,False,False,0.0
+AS13,trend 10/90,4867,False,False,False,0.0
+AS13,trend 10/90,4897,False,False,False,0.0
+AS13,trend 10/90,4927,False,False,False,0.0
+AS13,trend 10/90,4957,False,False,False,0.0
+AS13,yoy,3217,True,True,True,0.02142857142857143
+AS13,yoy,3247,True,True,True,0.021505376344086023
+AS13,yoy,3277,True,True,True,0.021505376344086023
+AS13,yoy,3307,True,True,True,0.021505376344086023
+AS13,yoy,3337,True,False,True,0.0
+AS13,yoy,3367,True,False,True,0.0
+AS13,yoy,3397,True,False,True,0.0
+AS13,yoy,3427,True,False,True,0.0
+AS13,yoy,3457,True,False,True,0.0
+AS13,yoy,3487,True,False,False,0.0
+AS13,yoy,3517,False,False,False,0.0
+AS13,yoy,3547,False,False,False,0.0
+AS13,yoy,3577,False,False,False,0.0
+AS13,yoy,3607,False,False,False,0.0
+AS13,yoy,3637,False,False,False,0.0
+AS13,yoy,3667,False,False,False,0.0
+AS13,yoy,3697,False,False,False,0.0
+AS13,yoy,3727,False,False,False,0.0
+AS13,yoy,3757,False,False,False,0.0
+AS13,yoy,3787,False,False,False,0.0
+AS13,yoy,3817,False,False,False,0.0
+AS13,yoy,3847,False,False,False,0.0
+AS13,yoy,3877,False,False,True,0.0
+AS13,yoy,3907,False,False,True,0.0
+AS13,yoy,3937,False,False,True,0.0
+AS13,yoy,3967,False,False,True,0.0
+AS13,yoy,3997,False,False,True,0.0
+AS13,yoy,4027,False,False,True,0.0
+AS13,yoy,4057,False,False,True,0.0
+AS13,yoy,4087,False,False,True,0.0
+AS13,yoy,4117,False,True,True,0.07
+AS13,yoy,4147,False,True,True,0.07
+AS13,yoy,4177,False,True,False,0.07
+AS13,yoy,4207,False,True,False,0.06965174129353234
+AS13,yoy,4237,False,True,False,0.06698564593301436
+AS13,yoy,4267,False,True,False,0.058577405857740586
+AS13,yoy,4297,False,True,False,0.05204460966542751
+AS13,yoy,4327,False,True,False,0.047619047619047616
+AS13,yoy,4357,False,True,False,0.0498220640569395
+AS13,yoy,4387,False,False,False,0.0
+AS13,yoy,4417,False,False,False,0.0
+AS13,yoy,4447,False,False,False,0.0
+AS13,yoy,4477,False,False,False,0.0
+AS13,yoy,4507,False,False,False,0.0
+AS13,yoy,4537,False,False,False,0.0
+AS13,yoy,4567,False,False,False,0.0
+AS13,yoy,4597,False,False,False,0.0
+AS13,yoy,4627,False,False,False,0.0
+AS13,yoy,4657,False,False,False,0.0
+AS13,yoy,4687,False,False,False,0.0
+AS13,yoy,4717,False,False,False,0.0
+AS13,yoy,4747,False,False,False,0.0
+AS13,yoy,4777,False,False,False,0.0
+AS13,yoy,4807,False,False,False,0.0
+AS13,yoy,4837,False,False,False,0.0
+AS13,yoy,4867,False,False,False,0.0
+AS13,yoy,4897,False,False,False,0.0
+AS13,yoy,4927,False,False,False,0.0
+AS13,yoy,4957,False,False,False,0.0
+AS13,cusum,3217,True,True,True,0.02142857142857143
+AS13,cusum,3247,True,True,True,0.021505376344086023
+AS13,cusum,3277,True,True,True,0.021505376344086023
+AS13,cusum,3307,True,True,True,0.021505376344086023
+AS13,cusum,3337,True,False,True,0.0
+AS13,cusum,3367,True,False,True,0.0
+AS13,cusum,3397,False,False,True,0.0
+AS13,cusum,3427,False,False,True,0.0
+AS13,cusum,3457,False,False,True,0.0
+AS13,cusum,3487,True,False,False,0.0
+AS13,cusum,3517,True,False,False,0.0
+AS13,cusum,3547,True,False,False,0.0
+AS13,cusum,3577,True,False,False,0.0
+AS13,cusum,3607,True,False,False,0.0
+AS13,cusum,3637,True,False,False,0.0
+AS13,cusum,3667,True,False,False,0.0
+AS13,cusum,3697,True,False,False,0.0
+AS13,cusum,3727,True,False,False,0.0
+AS13,cusum,3757,False,False,False,0.0
+AS13,cusum,3787,False,False,False,0.0
+AS13,cusum,3817,False,False,False,0.0
+AS13,cusum,3847,False,False,False,0.0
+AS13,cusum,3877,False,False,True,0.0
+AS13,cusum,3907,False,False,True,0.0
+AS13,cusum,3937,False,False,True,0.0
+AS13,cusum,3967,False,False,True,0.0
+AS13,cusum,3997,False,False,True,0.0
+AS13,cusum,4027,False,False,True,0.0
+AS13,cusum,4057,False,False,True,0.0
+AS13,cusum,4087,False,False,True,0.0
+AS13,cusum,4117,False,True,True,0.07
+AS13,cusum,4147,False,True,True,0.07
+AS13,cusum,4177,False,True,False,0.07
+AS13,cusum,4207,False,True,False,0.06965174129353234
+AS13,cusum,4237,False,True,False,0.06698564593301436
+AS13,cusum,4267,False,True,False,0.058577405857740586
+AS13,cusum,4297,False,True,False,0.05204460966542751
+AS13,cusum,4327,False,True,False,0.047619047619047616
+AS13,cusum,4357,False,True,False,0.0498220640569395
+AS13,cusum,4387,False,False,False,0.0
+AS13,cusum,4417,False,False,False,0.0
+AS13,cusum,4447,False,False,False,0.0
+AS13,cusum,4477,False,False,False,0.0
+AS13,cusum,4507,False,False,False,0.0
+AS13,cusum,4537,False,False,False,0.0
+AS13,cusum,4567,False,False,False,0.0
+AS13,cusum,4597,False,False,False,0.0
+AS13,cusum,4627,False,False,False,0.0
+AS13,cusum,4657,False,False,False,0.0
+AS13,cusum,4687,False,False,False,0.0
+AS13,cusum,4717,False,False,False,0.0
+AS13,cusum,4747,False,False,False,0.0
+AS13,cusum,4777,False,False,False,0.0
+AS13,cusum,4807,False,False,False,0.0
+AS13,cusum,4837,False,False,False,0.0
+AS13,cusum,4867,False,False,False,0.0
+AS13,cusum,4897,False,False,False,0.0
+AS13,cusum,4927,False,False,False,0.0
+AS13,cusum,4957,False,False,False,0.0
+AS14,scan 1/99,3209,False,True,True,0.10043668122270742
+AS14,scan 1/99,3239,False,True,True,0.0888030888030888
+AS14,scan 1/99,3269,False,True,True,0.08243727598566308
+AS14,scan 1/99,3299,False,True,True,0.08243727598566308
+AS14,scan 1/99,3329,False,True,True,0.05434782608695652
+AS14,scan 1/99,3359,False,False,True,0.0
+AS14,scan 1/99,3389,False,False,True,0.0
+AS14,scan 1/99,3419,False,False,True,0.0
+AS14,scan 1/99,3449,False,False,True,0.0
+AS14,scan 1/99,3479,False,False,True,0.0
+AS14,scan 1/99,3509,False,False,False,0.0
+AS14,scan 1/99,3539,False,False,False,0.0
+AS14,scan 1/99,3569,False,False,False,0.0
+AS14,scan 1/99,3599,False,False,False,0.0
+AS14,scan 1/99,3629,False,False,False,0.0
+AS14,scan 1/99,3659,False,False,False,0.0
+AS14,scan 1/99,3689,False,False,False,0.0
+AS14,scan 1/99,3719,False,False,False,0.0
+AS14,scan 1/99,3749,False,False,False,0.0
+AS14,scan 1/99,3779,False,True,False,0.025423728813559324
+AS14,scan 1/99,3809,False,True,False,0.02027027027027027
+AS14,scan 1/99,3839,False,True,True,0.016853932584269662
+AS14,scan 1/99,3869,False,True,True,0.014705882352941176
+AS14,scan 1/99,3899,False,True,True,0.014423076923076924
+AS14,scan 1/99,3929,False,True,True,0.012605042016806723
+AS14,scan 1/99,3959,False,True,True,0.011194029850746268
+AS14,scan 1/99,3989,False,True,True,0.010033444816053512
+AS14,scan 1/99,4019,False,True,True,0.010380622837370242
+AS14,scan 1/99,4049,False,False,True,0.0
+AS14,scan 1/99,4079,False,True,True,0.006920415224913495
+AS14,scan 1/99,4109,False,True,True,0.08214285714285714
+AS14,scan 1/99,4139,False,True,True,0.092
+AS14,scan 1/99,4169,False,True,False,0.10454545454545454
+AS14,scan 1/99,4199,False,True,False,0.11442786069651742
+AS14,scan 1/99,4229,False,True,False,0.11442786069651742
+AS14,scan 1/99,4259,False,True,True,0.11442786069651742
+AS14,scan 1/99,4289,False,True,True,0.11442786069651742
+AS14,scan 1/99,4319,False,True,True,0.11219512195121951
+AS14,scan 1/99,4349,False,True,True,0.11979166666666667
+AS14,scan 1/99,4379,False,False,True,0.0
+AS14,scan 1/99,4409,False,False,True,0.0
+AS14,scan 1/99,4439,True,False,True,0.0
+AS14,scan 1/99,4469,True,False,True,0.0
+AS14,scan 1/99,4499,True,False,True,0.0
+AS14,scan 1/99,4529,True,False,False,0.0
+AS14,scan 1/99,4559,True,False,False,0.0
+AS14,scan 1/99,4589,True,False,False,0.0
+AS14,scan 1/99,4619,True,False,True,0.0
+AS14,scan 1/99,4649,True,False,True,0.0
+AS14,scan 1/99,4679,True,False,True,0.0
+AS14,scan 1/99,4709,True,False,True,0.0
+AS14,scan 1/99,4739,True,False,True,0.0
+AS14,scan 1/99,4769,True,True,True,0.10795454545454546
+AS14,scan 1/99,4799,True,True,True,0.1638418079096045
+AS14,scan 1/99,4829,True,True,True,0.1638418079096045
+AS14,scan 1/99,4859,True,True,True,0.1638418079096045
+AS14,scan 1/99,4889,True,True,True,0.1686046511627907
+AS14,scan 1/99,4919,True,True,False,0.20422535211267606
+AS14,scan 1/99,4949,True,True,True,0.17365269461077845
+AS14,trend 10/90,3209,False,True,True,0.10043668122270742
+AS14,trend 10/90,3239,False,True,True,0.0888030888030888
+AS14,trend 10/90,3269,False,True,True,0.08243727598566308
+AS14,trend 10/90,3299,False,True,True,0.08243727598566308
+AS14,trend 10/90,3329,False,True,True,0.05434782608695652
+AS14,trend 10/90,3359,False,False,True,0.0
+AS14,trend 10/90,3389,False,False,True,0.0
+AS14,trend 10/90,3419,False,False,True,0.0
+AS14,trend 10/90,3449,False,False,True,0.0
+AS14,trend 10/90,3479,False,False,True,0.0
+AS14,trend 10/90,3509,False,False,False,0.0
+AS14,trend 10/90,3539,False,False,False,0.0
+AS14,trend 10/90,3569,False,False,False,0.0
+AS14,trend 10/90,3599,False,False,False,0.0
+AS14,trend 10/90,3629,False,False,False,0.0
+AS14,trend 10/90,3659,False,False,False,0.0
+AS14,trend 10/90,3689,False,False,False,0.0
+AS14,trend 10/90,3719,False,False,False,0.0
+AS14,trend 10/90,3749,False,False,False,0.0
+AS14,trend 10/90,3779,False,True,False,0.025423728813559324
+AS14,trend 10/90,3809,False,True,False,0.02027027027027027
+AS14,trend 10/90,3839,False,True,True,0.016853932584269662
+AS14,trend 10/90,3869,False,True,True,0.014705882352941176
+AS14,trend 10/90,3899,False,True,True,0.014423076923076924
+AS14,trend 10/90,3929,False,True,True,0.012605042016806723
+AS14,trend 10/90,3959,False,True,True,0.011194029850746268
+AS14,trend 10/90,3989,False,True,True,0.010033444816053512
+AS14,trend 10/90,4019,False,True,True,0.010380622837370242
+AS14,trend 10/90,4049,False,False,True,0.0
+AS14,trend 10/90,4079,False,True,True,0.006920415224913495
+AS14,trend 10/90,4109,False,True,True,0.08214285714285714
+AS14,trend 10/90,4139,False,True,True,0.092
+AS14,trend 10/90,4169,False,True,False,0.10454545454545454
+AS14,trend 10/90,4199,False,True,False,0.11442786069651742
+AS14,trend 10/90,4229,False,True,False,0.11442786069651742
+AS14,trend 10/90,4259,False,True,True,0.11442786069651742
+AS14,trend 10/90,4289,False,True,True,0.11442786069651742
+AS14,trend 10/90,4319,False,True,True,0.11219512195121951
+AS14,trend 10/90,4349,False,True,True,0.11979166666666667
+AS14,trend 10/90,4379,False,False,True,0.0
+AS14,trend 10/90,4409,False,False,True,0.0
+AS14,trend 10/90,4439,True,False,True,0.0
+AS14,trend 10/90,4469,True,False,True,0.0
+AS14,trend 10/90,4499,True,False,True,0.0
+AS14,trend 10/90,4529,True,False,False,0.0
+AS14,trend 10/90,4559,True,False,False,0.0
+AS14,trend 10/90,4589,True,False,False,0.0
+AS14,trend 10/90,4619,True,False,True,0.0
+AS14,trend 10/90,4649,True,False,True,0.0
+AS14,trend 10/90,4679,True,False,True,0.0
+AS14,trend 10/90,4709,True,False,True,0.0
+AS14,trend 10/90,4739,True,False,True,0.0
+AS14,trend 10/90,4769,True,True,True,0.10795454545454546
+AS14,trend 10/90,4799,True,True,True,0.1638418079096045
+AS14,trend 10/90,4829,True,True,True,0.1638418079096045
+AS14,trend 10/90,4859,True,True,True,0.1638418079096045
+AS14,trend 10/90,4889,True,True,True,0.1686046511627907
+AS14,trend 10/90,4919,True,True,False,0.20422535211267606
+AS14,trend 10/90,4949,True,True,True,0.17365269461077845
+AS14,yoy,3209,False,True,True,0.10043668122270742
+AS14,yoy,3239,False,True,True,0.0888030888030888
+AS14,yoy,3269,False,True,True,0.08243727598566308
+AS14,yoy,3299,False,True,True,0.08243727598566308
+AS14,yoy,3329,False,True,True,0.05434782608695652
+AS14,yoy,3359,False,False,True,0.0
+AS14,yoy,3389,False,False,True,0.0
+AS14,yoy,3419,False,False,True,0.0
+AS14,yoy,3449,False,False,True,0.0
+AS14,yoy,3479,False,False,True,0.0
+AS14,yoy,3509,False,False,False,0.0
+AS14,yoy,3539,False,False,False,0.0
+AS14,yoy,3569,False,False,False,0.0
+AS14,yoy,3599,False,False,False,0.0
+AS14,yoy,3629,False,False,False,0.0
+AS14,yoy,3659,False,False,False,0.0
+AS14,yoy,3689,False,False,False,0.0
+AS14,yoy,3719,False,False,False,0.0
+AS14,yoy,3749,False,False,False,0.0
+AS14,yoy,3779,False,True,False,0.025423728813559324
+AS14,yoy,3809,False,True,False,0.02027027027027027
+AS14,yoy,3839,False,True,True,0.016853932584269662
+AS14,yoy,3869,False,True,True,0.014705882352941176
+AS14,yoy,3899,False,True,True,0.014423076923076924
+AS14,yoy,3929,False,True,True,0.012605042016806723
+AS14,yoy,3959,False,True,True,0.011194029850746268
+AS14,yoy,3989,False,True,True,0.010033444816053512
+AS14,yoy,4019,False,True,True,0.010380622837370242
+AS14,yoy,4049,False,False,True,0.0
+AS14,yoy,4079,False,True,True,0.006920415224913495
+AS14,yoy,4109,False,True,True,0.08214285714285714
+AS14,yoy,4139,False,True,True,0.092
+AS14,yoy,4169,False,True,False,0.10454545454545454
+AS14,yoy,4199,False,True,False,0.11442786069651742
+AS14,yoy,4229,False,True,False,0.11442786069651742
+AS14,yoy,4259,False,True,True,0.11442786069651742
+AS14,yoy,4289,False,True,True,0.11442786069651742
+AS14,yoy,4319,False,True,True,0.11219512195121951
+AS14,yoy,4349,False,True,True,0.11979166666666667
+AS14,yoy,4379,False,False,True,0.0
+AS14,yoy,4409,False,False,True,0.0
+AS14,yoy,4439,True,False,True,0.0
+AS14,yoy,4469,True,False,True,0.0
+AS14,yoy,4499,True,False,True,0.0
+AS14,yoy,4529,True,False,False,0.0
+AS14,yoy,4559,True,False,False,0.0
+AS14,yoy,4589,True,False,False,0.0
+AS14,yoy,4619,True,False,True,0.0
+AS14,yoy,4649,True,False,True,0.0
+AS14,yoy,4679,True,False,True,0.0
+AS14,yoy,4709,True,False,True,0.0
+AS14,yoy,4739,True,False,True,0.0
+AS14,yoy,4769,True,True,True,0.10795454545454546
+AS14,yoy,4799,True,True,True,0.1638418079096045
+AS14,yoy,4829,True,True,True,0.1638418079096045
+AS14,yoy,4859,True,True,True,0.1638418079096045
+AS14,yoy,4889,True,True,True,0.1686046511627907
+AS14,yoy,4919,True,True,False,0.20422535211267606
+AS14,yoy,4949,True,True,True,0.17365269461077845
+AS14,cusum,3209,False,True,True,0.10043668122270742
+AS14,cusum,3239,False,True,True,0.0888030888030888
+AS14,cusum,3269,False,True,True,0.08243727598566308
+AS14,cusum,3299,False,True,True,0.08243727598566308
+AS14,cusum,3329,False,True,True,0.05434782608695652
+AS14,cusum,3359,False,False,True,0.0
+AS14,cusum,3389,False,False,True,0.0
+AS14,cusum,3419,False,False,True,0.0
+AS14,cusum,3449,False,False,True,0.0
+AS14,cusum,3479,False,False,True,0.0
+AS14,cusum,3509,False,False,False,0.0
+AS14,cusum,3539,False,False,False,0.0
+AS14,cusum,3569,False,False,False,0.0
+AS14,cusum,3599,False,False,False,0.0
+AS14,cusum,3629,False,False,False,0.0
+AS14,cusum,3659,False,False,False,0.0
+AS14,cusum,3689,False,False,False,0.0
+AS14,cusum,3719,False,False,False,0.0
+AS14,cusum,3749,False,False,False,0.0
+AS14,cusum,3779,False,True,False,0.025423728813559324
+AS14,cusum,3809,False,True,False,0.02027027027027027
+AS14,cusum,3839,False,True,True,0.016853932584269662
+AS14,cusum,3869,False,True,True,0.014705882352941176
+AS14,cusum,3899,False,True,True,0.014423076923076924
+AS14,cusum,3929,False,True,True,0.012605042016806723
+AS14,cusum,3959,False,True,True,0.011194029850746268
+AS14,cusum,3989,False,True,True,0.010033444816053512
+AS14,cusum,4019,False,True,True,0.010380622837370242
+AS14,cusum,4049,False,False,True,0.0
+AS14,cusum,4079,False,True,True,0.006920415224913495
+AS14,cusum,4109,False,True,True,0.08214285714285714
+AS14,cusum,4139,False,True,True,0.092
+AS14,cusum,4169,False,True,False,0.10454545454545454
+AS14,cusum,4199,False,True,False,0.11442786069651742
+AS14,cusum,4229,False,True,False,0.11442786069651742
+AS14,cusum,4259,False,True,True,0.11442786069651742
+AS14,cusum,4289,False,True,True,0.11442786069651742
+AS14,cusum,4319,False,True,True,0.11219512195121951
+AS14,cusum,4349,False,True,True,0.11979166666666667
+AS14,cusum,4379,False,False,True,0.0
+AS14,cusum,4409,False,False,True,0.0
+AS14,cusum,4439,False,False,True,0.0
+AS14,cusum,4469,True,False,True,0.0
+AS14,cusum,4499,True,False,True,0.0
+AS14,cusum,4529,True,False,False,0.0
+AS14,cusum,4559,True,False,False,0.0
+AS14,cusum,4589,True,False,False,0.0
+AS14,cusum,4619,True,False,True,0.0
+AS14,cusum,4649,True,False,True,0.0
+AS14,cusum,4679,True,False,True,0.0
+AS14,cusum,4709,True,False,True,0.0
+AS14,cusum,4739,True,False,True,0.0
+AS14,cusum,4769,True,True,True,0.10795454545454546
+AS14,cusum,4799,True,True,True,0.1638418079096045
+AS14,cusum,4829,True,True,True,0.1638418079096045
+AS14,cusum,4859,True,True,True,0.1638418079096045
+AS14,cusum,4889,True,True,True,0.1686046511627907
+AS14,cusum,4919,True,True,False,0.20422535211267606
+AS14,cusum,4949,True,True,True,0.17365269461077845
+AS33,scan 1/99,2372,False,False,True,0.0
+AS33,scan 1/99,2402,True,False,True,0.0
+AS33,scan 1/99,2432,True,False,True,0.0
+AS33,scan 1/99,2462,True,False,True,0.0
+AS33,scan 1/99,2492,True,True,True,0.053763440860215055
+AS33,scan 1/99,2522,True,True,True,0.06382978723404255
+AS33,scan 1/99,2552,True,True,True,0.06696428571428571
+AS33,scan 1/99,2582,True,True,True,0.06696428571428571
+AS33,scan 1/99,2612,True,True,True,0.06696428571428571
+AS33,scan 1/99,2642,True,True,True,0.06696428571428571
+AS33,scan 1/99,2672,True,True,True,0.06696428571428571
+AS33,scan 1/99,2702,True,True,True,0.06696428571428571
+AS33,scan 1/99,2852,True,False,True,0.0
+AS33,scan 1/99,2882,True,False,False,0.0
+AS33,scan 1/99,2912,False,False,False,0.0
+AS33,scan 1/99,2942,False,False,False,0.0
+AS33,scan 1/99,2972,False,False,False,0.0
+AS33,scan 1/99,3002,False,False,False,0.0
+AS33,scan 1/99,3032,False,False,False,0.0
+AS33,scan 1/99,3062,False,False,False,0.0
+AS33,scan 1/99,3092,False,False,False,0.0
+AS33,scan 1/99,3122,False,False,False,0.0
+AS33,scan 1/99,3152,False,False,False,0.0
+AS33,scan 1/99,3182,False,False,False,0.0
+AS33,trend 10/90,2372,False,False,True,0.0
+AS33,trend 10/90,2402,False,False,True,0.0
+AS33,trend 10/90,2432,True,False,True,0.0
+AS33,trend 10/90,2462,True,False,True,0.0
+AS33,trend 10/90,2492,True,True,True,0.053763440860215055
+AS33,trend 10/90,2522,True,True,True,0.06382978723404255
+AS33,trend 10/90,2552,True,True,True,0.06696428571428571
+AS33,trend 10/90,2582,True,True,True,0.06696428571428571
+AS33,trend 10/90,2612,True,True,True,0.06696428571428571
+AS33,trend 10/90,2642,True,True,True,0.06696428571428571
+AS33,trend 10/90,2672,True,True,True,0.06696428571428571
+AS33,trend 10/90,2702,True,True,True,0.06696428571428571
+AS33,trend 10/90,2852,True,False,True,0.0
+AS33,trend 10/90,2882,True,False,False,0.0
+AS33,trend 10/90,2912,True,False,False,0.0
+AS33,trend 10/90,2942,False,False,False,0.0
+AS33,trend 10/90,2972,False,False,False,0.0
+AS33,trend 10/90,3002,False,False,False,0.0
+AS33,trend 10/90,3032,False,False,False,0.0
+AS33,trend 10/90,3062,False,False,False,0.0
+AS33,trend 10/90,3092,False,False,False,0.0
+AS33,trend 10/90,3122,False,False,False,0.0
+AS33,trend 10/90,3152,False,False,False,0.0
+AS33,trend 10/90,3182,False,False,False,0.0
+AS33,yoy,2372,False,False,True,0.0
+AS33,yoy,2402,False,False,True,0.0
+AS33,yoy,2432,False,False,True,0.0
+AS33,yoy,2462,False,False,True,0.0
+AS33,yoy,2492,False,True,True,0.053763440860215055
+AS33,yoy,2522,False,True,True,0.06382978723404255
+AS33,yoy,2552,False,True,True,0.06696428571428571
+AS33,yoy,2582,False,True,True,0.06696428571428571
+AS33,yoy,2612,False,True,True,0.06696428571428571
+AS33,yoy,2642,False,True,True,0.06696428571428571
+AS33,yoy,2672,False,True,True,0.06696428571428571
+AS33,yoy,2702,False,True,True,0.06696428571428571
+AS33,yoy,2852,True,False,True,0.0
+AS33,yoy,2882,True,False,False,0.0
+AS33,yoy,2912,True,False,False,0.0
+AS33,yoy,2942,True,False,False,0.0
+AS33,yoy,2972,True,False,False,0.0
+AS33,yoy,3002,True,False,False,0.0
+AS33,yoy,3032,True,False,False,0.0
+AS33,yoy,3062,True,False,False,0.0
+AS33,yoy,3092,True,False,False,0.0
+AS33,yoy,3122,True,False,False,0.0
+AS33,yoy,3152,True,False,False,0.0
+AS33,yoy,3182,True,False,False,0.0
+AS33,cusum,2372,False,False,True,0.0
+AS33,cusum,2402,False,False,True,0.0
+AS33,cusum,2432,False,False,True,0.0
+AS33,cusum,2462,False,False,True,0.0
+AS33,cusum,2492,False,True,True,0.053763440860215055
+AS33,cusum,2522,False,True,True,0.06382978723404255
+AS33,cusum,2552,False,True,True,0.06696428571428571
+AS33,cusum,2582,False,True,True,0.06696428571428571
+AS33,cusum,2612,False,True,True,0.06696428571428571
+AS33,cusum,2642,False,True,True,0.06696428571428571
+AS33,cusum,2672,False,True,True,0.06696428571428571
+AS33,cusum,2702,True,True,True,0.06696428571428571
+AS33,cusum,2852,True,False,True,0.0
+AS33,cusum,2882,False,False,False,0.0
+AS33,cusum,2912,False,False,False,0.0
+AS33,cusum,2942,False,False,False,0.0
+AS33,cusum,2972,True,False,False,0.0
+AS33,cusum,3002,True,False,False,0.0
+AS33,cusum,3032,True,False,False,0.0
+AS33,cusum,3062,True,False,False,0.0
+AS33,cusum,3092,True,False,False,0.0
+AS33,cusum,3122,True,False,False,0.0
+AS33,cusum,3152,True,False,False,0.0
+AS33,cusum,3182,False,False,False,0.0

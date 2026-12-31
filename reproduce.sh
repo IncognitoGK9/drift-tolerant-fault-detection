@@ -12,6 +12,7 @@ else
   [ -d "$OUT/simulation/noise_runs" ] || cp -r results/simulation/noise_runs "$OUT/simulation/"
   bash simulation/run_all.sh
   cp results/photovoltaic/{pv_runs.csv.gz,envelope_by_stream.csv,width_without_model.csv,narrower_envelope.csv} "$OUT/photovoltaic/"
+  cp results/photovoltaic/{price_*,envelope_windows.csv,envelope_runs.csv,envelope_output.txt} "$OUT/photovoltaic/"                 # steps 7 and 8 need the daily streams, which come from the raw data
   (cd photovoltaic && python3 5_tables.py > "$OUT/photovoltaic/pv_tables.txt" && python3 6_predicted_days.py > "$OUT/photovoltaic/predicted_days.txt")
 fi
 python3 figures/fig2_twin.py; python3 figures/fig3_law.py

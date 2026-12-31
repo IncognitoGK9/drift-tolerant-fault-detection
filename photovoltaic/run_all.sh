@@ -9,3 +9,5 @@ python3 3_clean_and_envelope.py
 python3 4_faults.py > "$R/pv_log.txt"
 python3 5_tables.py > "$R/pv_tables.txt"
 python3 6_predicted_days.py > "$R/predicted_days.txt"
+for w in 181 91 365; do python3 7_price_on_measured_noise.py $w > "$R/price_output_$w.txt"; done
+python3 8_envelope_excursions.py > "$R/envelope_output.txt"
