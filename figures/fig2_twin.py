@@ -1,4 +1,4 @@
-"""Fig. 2: the closest normal path (the twin) for r = 4w, from the exact quadratic program. Deterministic."""
+"""Figs. 1 and 2: the closest normal path (the twin) and its gap to the faulty path, for r = 4w, from the exact quadratic program. Deterministic."""
 import os
 import numpy as np
 from scipy.optimize import lsq_linear

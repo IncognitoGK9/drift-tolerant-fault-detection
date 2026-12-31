@@ -71,9 +71,9 @@ Step 3 also treats the further streams of step 2 when they are present; they are
 
 | Result in the paper | Script | Saved result |
 |---|---|---|
-| Fig. 1, closest normal path | `figures/fig2_twin.py` | `results/figures/fig_vtwin_a.png` (the gap, `fig_vtwin_b.png`, is not printed) |
-| Fig. 2(a), delay against the law | `simulation/law.py`, `figures/fig3_law.py` | `results/simulation/law.json` |
-| Fig. 2(b), price of tolerance in simulation | `simulation/price_of_tolerance.py`, `figures/fig3_law.py` | `price_of_tolerance.csv` |
+| Figs. 1 and 2, closest normal path and its gap to the faulty path | `figures/fig2_twin.py` | `results/figures/fig_vtwin_a.png`, `fig_vtwin_b.png` |
+| Fig. 3(a), delay against the law | `simulation/law.py`, `figures/fig3_law.py` | `results/simulation/law.json` |
+| Fig. 3(b), price of tolerance in simulation | `simulation/price_of_tolerance.py`, `figures/fig3_law.py` | `price_of_tolerance.csv` |
 | Lemma 1 in 27 cases | `simulation/lemma1.py` | `lemma1.json` |
 | Efficiency of the 12 shapes | `simulation/efficiency_range.py` | `efficiency_range_output.txt` |
 | Exact thresholds, false alarms | `simulation/detectors.c`, `false_alarms.py` | `noise_runs/`, `false_alarms_output.txt` |
