@@ -1,4 +1,4 @@
-"""Mean delay of the scan (shape known, formula threshold) against k* on the least favourable stream (Fig. 3(a), Theorems 1 and 2).
+"""Mean delay of the scan (shape known, formula threshold) against k* on the least favourable stream (Fig. 6(a), Theorems 1 and 2).
 w = 0.02; r/w = 1.05 to 4; gamma = 1e4, 1e6, 1e8; 2,000 runs per point. The slowest script here."""
 import json, os, time
 import numpy as np

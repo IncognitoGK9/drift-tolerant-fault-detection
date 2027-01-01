@@ -28,7 +28,7 @@ g = json.load(open(S + "lemma1.json"))
 check("cases", "27", g["n"]); check("largest error of the leading term, %", "8.5", 100 * g["max_lead"]); check("the same at k = 47, %", "3.4", 100 * g["lead_at_k47"])
 check("with the correction, %", "0.93", 100 * g["max_corr"]); check("spread over envelopes", (0, 1e-12), g["spread_asym"])
 
-print("== The law and the price (Section VI-A, Fig. 3)")
+print("== The law and the price (Section VI-A, Fig. 6)")
 law = pd.DataFrame(json.load(open(S + "law.json"))); law["x"] = law["mean"] / law.kstar
 for gam, lo, hi in ((1e4, "1.15", "1.16"), (1e6, "1.11", "1.12"), (1e8, "1.08", "1.09")):
     x = law[law.gamma == gam].x; check(f"delay / k*, gamma {gam:.0e}, smallest", lo, x.min()); check(f"delay / k*, gamma {gam:.0e}, largest", hi, x.max())

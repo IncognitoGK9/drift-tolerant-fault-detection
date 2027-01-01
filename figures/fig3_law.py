@@ -1,4 +1,4 @@
-"""Fig. 3: simulation against the law, from law.json and price_of_tolerance.csv in $OUT/simulation. No simulation is rerun."""
+"""Fig. 6: simulation against the law, from law.json and price_of_tolerance.csv in $OUT/simulation. No simulation is rerun."""
 import json, os, numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 plt.rcParams.update({"font.size":9,"axes.labelsize":9,"legend.fontsize":8,"xtick.labelsize":8.5,"ytick.labelsize":8.5,"font.family":"serif","mathtext.fontset":"cm"})

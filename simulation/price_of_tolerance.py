@@ -1,4 +1,4 @@
-"""Delays of the scan with and without drift, and the price of tolerance (Fig. 3(b), Corollary 1).
+"""Delays of the scan with and without drift, and the price of tolerance (Fig. 6(b), Corollary 1).
 Noise level 1; for each ratio k = r/w, w is set so that k* = 40 steps at log gamma = 15. History of 1,024 steps before the onset.
 With drift: the least favourable stream in cone coordinates (slope w, then w - r). Without drift: slope 0, then -r, and the
 scan for a constant normal level. Formula threshold sqrt(2 log(4 gamma |F|)). Arms: shape known ("oracle"), 12 shapes
